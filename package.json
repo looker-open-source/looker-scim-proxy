@@ -23,7 +23,7 @@
     "@looker/sdk-rtl": "^21.6.4",
     "@types/lowdb": "^1.0.9",
     "dotenv": "^16.4.7",
-    "express": "^4.21.2",
+    "express": "^4.22.2",
     "lowdb": "^1.0.0",
     "winston": "^3.17.0"
   },
